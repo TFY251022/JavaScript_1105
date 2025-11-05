@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>函式</title>
+    <script>
+        // 建立基本函式
+        function say() {
+            console.log("Hello World!");
+        }
+
+        // 執行函式
+        say();
+
+        // 帶參數的函式
+        function greet01(name) {
+            console.log("Hello," + name);
+        }
+        greet01("Alex");
+
+        // 帶多個參數的函式
+        function greet01(greeting, name) {
+            console.log(greeting + "," + name);
+        }
+        greet01("Hi", "Alex");
+
+        // 回傳值
+
+        function getMessage01() {
+            return "Good job!";
+        }
+        console.log(getMessage01());
+
+
+        function getMessage02(name) {
+            // 回傳
+            return "Good job!" + name;
+        }
+        console.log(getMessage02("Bill"));
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

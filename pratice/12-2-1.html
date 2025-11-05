@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window子物件</title>
+    <script>
+        // navigation 瀏覽器本身的資訊
+        let strBrowser = '';
+        let strUsrAg = window.navigator.userAgent;
+
+        document.write(strUsrAg);
+        // hr 底線
+        document.write("<hr />");
+
+        // 手機有Moblie
+        if (strUsrAg.indexOf("Mobile") > -1) {
+            strBrowser = "手機的瀏覽器";
+        }
+        else {
+            strBrowser = "桌機的瀏覽器";
+        }
+
+        document.write("正在使用:" + strBrowser)
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

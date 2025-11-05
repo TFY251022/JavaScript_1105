@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIFE馬上執行</title>
+    <script>
+        (
+            function () {
+                // 顯示在console面板上
+                console.log('Hello World!');
+                // 顯示在body中
+                document.write('Good Job!')
+            }
+        )();
+
+        (
+            function (name) {
+                // 跳出訊息
+                alert('Good job!' + name);
+
+            }
+        )("Darren");
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

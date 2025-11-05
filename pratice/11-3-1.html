@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>setTimeout</title>
+    <script>
+        // 時間單位:毫秒
+        setTimeout(function () {
+            alert('Hello World!');
+        }, 3000)
+
+        function getMessage01() {
+            alert('Good Job!');
+        }
+        setTimeout(getMessage01, 5000);
+
+        function getMessage02(greeting, name) {
+            alert(`${greeting}, ${name}`)
+        }
+        setTimeout(getMessage02, 8000, "Hi", "Darren");
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 連點兩下變大 -->
+    <button id="btn" style="width: 100px; height: 50px;">連點兩下: 0</button>
+
+    <script>
+        // 計數用的變數
+        let count = 0;
+        let width = 100;
+        let height = 50;
+
+        // dblclick 快速點擊兩次
+
+        document.querySelector('button#btn').addEventListener('dblclick', function () {
+            count++;
+            width += 30;
+            height += 30;
+            this.innerText = "連點兩下:" + count;
+            this.style.width = width + "px";
+            this.style.height = height + "px";
+
+        });
+
+
+    </script>
+</body>
+
+</html>
