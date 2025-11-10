@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>修改節點</title>
+</head>
+
+<body>
+    <ul id="myList">
+        <li>Item 01</li>
+        <li>Item 02</li>
+        <li>Item 03</li>
+    </ul>
+    <script>
+        // 取得容器
+        let myList = document.querySelector('ul#myList');
+        // 建立新的 li 
+        let newNode = document.createElement('li');
+        // 建立文字節點
+        let textNode = document.createTextNode("Hello world!");
+        // 將新節點加入新的 li
+        newNode.appendChild(textNode);
+        myList.appendChild(newNode);
+
+        // 取得 li[1]的元素
+        let refNode = document.querySelectorAll('li')[1];
+
+        // 將新節點插入前方
+        myList.insertBefore(newNode, refNode);
+
+        // 取代
+        myList.replaceChild(newNode, refNode);
+
+        let removeNode = document.querySelectorAll('li')[2];
+        // 移除
+        myList.removeChild(removeNode);
+
+    </script>
+
+</body>
+
+</html>
